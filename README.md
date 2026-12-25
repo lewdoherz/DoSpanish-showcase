@@ -16,7 +16,7 @@ I designed the activities for small hands on a tablet. The games and narration w
 
 ### Formas · El círculo
 
-![A blue circle alongside a listening button and a Spanish example about a wheel](screenshots/dospanish-shapes.webp)
+![A blue circle with a Spanish example about a wheel and a prompt to say the word together](screenshots/dospanish-shapes.webp)
 
 ## Android preview
 
